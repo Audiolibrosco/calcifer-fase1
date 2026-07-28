@@ -1,0 +1,8 @@
+[2026-07-21 07:59:40] ERROR | SuperCool | SuperCool error: Page.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input#cardNumber")
+
+[2026-07-21 08:01:06] ERROR | SuperCool | SuperCool error: Page.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input#cardNumber")
+

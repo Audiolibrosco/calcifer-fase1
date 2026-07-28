@@ -1,0 +1,15 @@
+{
+  "name": "charged.supercool",
+  "visible_name": "SuperCool",
+  "framework": "charged",
+  "type": "gateway",
+  "version": "1.0.0",
+  "min_core": "1.1.0",
+  "author": "Calcifer Team",
+  "status": "active",
+  "permissions": ["Owner", "Seller", "Premium", "Basic"],
+  "commands": ["/sc"],
+  "dependencies": ["playwright"],
+  "cost_credits": 1,
+  "description": "Gateway SuperCool — CHARGED + AVS (comparison.supercool.com)"
+}
